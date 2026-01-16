@@ -59,7 +59,6 @@ function gameplay(heroHealth, heroAttackPower, currentScore, currentLevel) {
             moveEnemies(); 
         }
     }
-
     function attackEnemies() {
         const directions = [
             { x: -1, y: 0 }, 

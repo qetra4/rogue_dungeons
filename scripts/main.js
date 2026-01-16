@@ -1,3 +1,11 @@
+window.restartGame = restartGame;
+window.WIDTH = 30;
+window.HEIGHT = 18;
+window.TILE_SIZE = 36;
+window.field = document.querySelector('.field');
+window.map = [];
+window.orizontalPassages = [];
+window.verticalPassages = [];
 let heroHealth = 100;
 let heroAttackPower = 25;
 let currentScore = 0;
@@ -14,7 +22,7 @@ function initGame() {
     renderMap();
     const mapReadyEvent = new Event('mapReady');
     document.dispatchEvent(mapReadyEvent);
-    //gameplay(heroHealth, heroAttackPower, currentScore, currentLevel);
+    gameplay(heroHealth, heroAttackPower, currentScore, currentLevel);
 }
 
 function renderMap() {
@@ -47,8 +55,6 @@ $(document).ready(function() {
 });
 
 function restartGame() {
-    initGame();
     document.querySelector('.stop-game-box').style.display = 'none';
+    initGame();
 }
-
-window.restartGame = restartGame;

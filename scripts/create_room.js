@@ -66,7 +66,7 @@ function generateRooms() {
         }
         attempts++;
     }
-    // Условие ниже пригождается где-то 1 раз к 30, если комант получилось много и они законфликтовали
+    
     if (roomsCreated < numRooms) {
         console.warn(`Не удалось создать все комнаты. Создано ${roomsCreated} из ${numRooms}`);
     }
@@ -216,7 +216,6 @@ function placeEnemies(count) {
 
 function renderMap() {
     field.innerHTML = '';
-    window.map = map;
     for (let y = 0; y < HEIGHT; y++) {
         for (let x = 0; x < WIDTH; x++) {
             let tile = document.createElement('div');
@@ -238,7 +237,7 @@ function renderMap() {
         }
     }
 }
-
+/*
 generateMap();
 generateRooms();
 generatePassages();
@@ -248,5 +247,7 @@ placeHero();
 placeEnemies(15);
 renderMap();
 
+
 const mapReadyEvent = new Event('mapReady');
 document.dispatchEvent(mapReadyEvent);
+*/
